@@ -1,0 +1,68 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Signika+Negative:wght@300..700&display=swap');
+
+
+@import "tailwindcss";
+
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text-dark);
+  font-family:
+    Signika Negative,
+    Inter,
+    sans-serif;
+}
+
+
+:root {
+  --primary: #9747ff;
+  --primary-dark: #7f2df4;
+  --background: #fafafa;
+  --text-dark: #292929;
+  --border: #e7e7e7;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+button {
+  cursor: pointer;
+}
+
+input,
+textarea,
+select {
+  outline: none;
+}
+
+.page-container {
+  @apply max-w-6xl mx-auto px-4 md:px-6;
+}
+
+.section-spacing {
+  @apply py-16 md:py-24;
+}
+
+.card-shadow {
+  @apply shadow-sm hover:shadow-lg transition-all duration-300;
+}
+
+.primary-btn {
+  @apply bg-purple-600 hover:bg-purple-700 text-white font-medium px-6 py-3 rounded-lg transition;
+}
+
+.outline-btn {
+  @apply border border-purple-600 text-purple-600 hover:bg-purple-50 px-6 py-3 rounded-lg transition;
+}
+
+.form-input {
+  @apply w-full border border-gray-300 rounded-lg px-4 py-3 focus:border-purple-600;
+}
+
+.form-label {
+  @apply block text-lg font-medium mb-2;
+}
